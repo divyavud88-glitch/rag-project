@@ -1,0 +1,10 @@
+langchain==0.2.14
+langchain-core==0.2.33
+langchain-community==0.2.12
+langchain-openai==0.1.22
+
+openai==1.109.1
+faiss-cpu==1.13.2
+pypdf==6.9.2
+tavily-python==0.7.23
+python-dotenv==1.0.1
